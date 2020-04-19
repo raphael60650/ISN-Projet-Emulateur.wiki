@@ -38,3 +38,14 @@ class Module():
 
 classModule["Module"] = Module()
 ```
+Une fois votre code fait, vous pouvez tester votre module, et voila ! Vous avez créé un mod !
+Cependant, il se peut que vous ayez besoin de plus de ressource, comme par exemple la difficulté sur laquelle est réglé le jeu, ou le nombre de vie configuré. Pour cela, vous avez besoin d'avoir accès au moteur du jeu qui le contient, c'est à dire la class `App`. Cette class contient la variable `App.config`, soit un dictionnaire contenant les paramètres, la valeur sur laquelle il est défini et enfin l'ensemble des possibilités que le joueur peut réglé. Cette configuration est sauvegardé dans le fichier `config.pickle` et est chargé au lancement du programme. Un fichier enregistré avec la librairie `pickle` est assez difficile à lire, alors il y a la version claire disponible dans le même dossier, `config.json`, contenant les mêmes données que le précédent mais sous le format json, plus facile à lire. Il devrait ressemblé à cela : 
+```Python
+{
+"Difficulté": 		{"Value": "Normal", 	"Available": ["Facile", "Normal", "Difficile"]},
+"Vie":			{"Value": 3, 		"Available": [1,2,3,4,5,6,7,8,9,10]},
+"Temps":		{"Value": 180, 		"Available": [30,45,60,"..."]},
+"Bonus de temps":	{"Value": 30, 		"Available": [0,10,20,30,"..."]}
+}
+```
+En cas de corruption du fichier `config.pickle`, ce fichier sera automatiquement recréé à partir de `config.json`. Ainsi, il est possible d'avoir accès à un paramètre à partir d'un module en utilisant `App.config["Paramètre"]["Value"]`. Par exemple, pour connaître la difficulté, il faudra utilisé `App.config["Paramètre"]["Value"]`, qui renvoie avec cette configuration "Normal"
