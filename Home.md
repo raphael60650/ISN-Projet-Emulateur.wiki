@@ -1,1 +1,4 @@
-Welcome to the ISN-Projet-Emulateur wiki!
+# Bienvenue dans le wiki de notre projet d'ISN !
+Ce projet à été créé par Raphaël Caron ainsi que Sebastian Zitouni. Inspiré du jeu [Keep Talking And Nobody Explode](https://keeptalkinggame.com/), le concept est de désamorcer une bombe (fictive) en désactivant un par un des modules consistants en des mini-puzzles. Le jeu se joue en coopération uniquement : un premier joueur, le démineur, tiendra dans ses mains la bombe en elle même et son coéquipier sera le guide, qui possédera un manuel de désamorçage contenant des informations sur les modules. Le but est que le démineur communique ses informations sur la bombe, comme des LEDs, et le guide doit indiquer, en fonction de ces signaux, lui donner des directives à suivre afin de correctement la désamorcer.
+
+Le code à été pensé pour être complètement modulable, et ainsi facilité grandement la création de mods afin de créer votre propre module, voir même d'en supprimer certains.
