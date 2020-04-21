@@ -1,18 +1,18 @@
 # Mods
-Un mod est une modification communautaire d'un jeu afin d'y ajouter un contenu. Cela permet aux joueurs de pouvoir ajouter leur concept à un jeu qu'il apprécie. Même si le projet n'est pas destinée à devenir un AAA et que ce n'est qu'un projet d'informatique, nous avons pensé cela important d'avoir un programme simple pour un joueur à moduler à sa guise. Voici alors comment installer ou créer un mod: 
+Un mod est une modification communautaire d'un jeu afin d'y ajouter un contenu. Cela permet aux joueurs de pouvoir ajouter leur concept à un jeu qu'il apprécie. Même si le projet n'est pas destiné à devenir un AAA et que ce n'est qu'un projet d'informatique, nous avons pensé cela important d'avoir un programme simple pour un joueur à moduler à sa guise. Voici alors comment installer ou créer un mod: 
 
-:warning: Les mods sont des codes python exécuté directement, si un module contient du code malveillant, il sera exécuté dès lors que le jeu lui même n'aura fait que se lancer, pensez donc à vérifier le contenue du mod avant de l'installer :warning:
+:warning: Les mods sont des codes python exécuté directement, si un module contient du code malveillant, il sera exécuté dès lors que le jeu lui-même n'aura fait que se lancer, pensez donc à vérifier le contenu du mod avant de l'installer :warning:
 
 ***
 ## Installer un mod
 
-La structure du code est plutôt simple : le fichier `main.pyw` contient le "moteur" du jeu, c'est à l'intérieur qu'est géré le menu et donc le lancement d'une partie. Ce code, à son lancement, initialise tous les autre scripts contenue dans le dossier `/module`. 
-Ainsi, pour installer un mod, il vous suffit de déposer dans ce dossier `/module` votre fichier python. Et voila ! Votre mod est à présent installé !
+La structure du code est plutôt simple : le fichier `main.pyw` contient le "moteur" du jeu, c'est à l'intérieur qu'est géré le menu et donc le lancement d'une partie. Ce code, à son lancement, initialise tous les autres scripts contenus dans le dossier `/module`. 
+Ainsi, pour installer un mod, il vous suffit de déposer dans ce dossier `/module` votre fichier python. Et voilà ! Votre mod est à présent installé !
 
 ***
 ## Créer un mod
 
-Pour créer un mod, la structure de votre module doit contenir obligatoirement une `class` qui contiendra le code en lui même de votre module. Cette class pour être chargé devra être ajouté à un dictionnaire nommé `classModule` en étant appelé. Par exemple : 
+Pour créer un mod, la structure de votre module doit contenir obligatoirement une `class` qui contiendra le code en lui-même de votre module. Cette class pour être chargé devra être ajouté à un dictionnaire nommé `classModule` en étant appelé. Par exemple : 
 ```Python
 class Module():
     def __init__(self):
@@ -22,7 +22,7 @@ classModule["Module"] = Module()
 ```
 Pourquoi faire cela ? Cela permet au moteur de pouvoir interagir simplement avec ces classes : en effet, le module d'affichage (`display.py`) est indispensable au jeu, puisqu'il permet de communiquer avec les joueurs, et cela permet de pouvoir interagir avec très clairement, par exemple pour afficher un texte : `classModule["display"].write("ici afficher un texte !")`.
 
-Pour le programme, il est cependant nécessaire d'intégrer certaine fonction pour que le jeu puisse correctement les exécuter, par exemple au lancement du jeu, ainsi qu'une variable : ces fonctions sont `start` et <voir fonction de réinitialisation>, et la variable `self.defuse` permettant au jeu de déterminer si le module à bel et bien été désamorcé. Cela peut être arrangé de la façon suivante : 
+Pour le programme, il est cependant nécessaire d'intégrer certaines fonctions pour que le jeu puisse correctement les exécuter, par exemple au lancement du jeu, ainsi qu'une variable : ces fonctions sont `start` et <voir fonction de réinitialisation>, et la variable `self.defuse` permettant au jeu de déterminer si le module a bel et bien été désamorcé. Cela peut être arrangé de la façon suivante : 
 ```python
 class Module():
     def __init__(self): # Très recommandé pour l'affichage même du module
@@ -39,7 +39,7 @@ class Module():
 classModule["Module"] = Module()
 ```
 Une fois votre code fait, vous pouvez tester votre module, et voila ! Vous avez créé un mod !
-Cependant, il se peut que vous ayez besoin de plus de ressource, comme par exemple la difficulté sur laquelle est réglé le jeu, ou le nombre de vie configuré. Pour cela, vous avez besoin d'avoir accès au moteur du jeu qui le contient, c'est à dire la class `App`. Cette class contient la variable `App.config`, soit un dictionnaire contenant les paramètres, la valeur sur laquelle il est défini et enfin l'ensemble des possibilités que le joueur peut réglé. Cette configuration est sauvegardé dans le fichier `config.pickle` et est chargé au lancement du programme. Un fichier enregistré avec la librairie `pickle` est assez difficile à lire, alors il y a la version claire disponible dans le même dossier, `config.json`, contenant les mêmes données que le précédent mais sous le format json, plus facile à lire. Il devrait ressemblé à cela : 
+Cependant, il se peut que vous ayez besoin de plus de ressource, comme par exemple la difficulté sur laquelle est réglé le jeu, ou le nombre de vies configuré. Pour cela, vous avez besoin d'avoir accès au moteur du jeu qui le contient, c'est-à-dire la class `App`. Cette class contient la variable `App.config`, soit un dictionnaire contenant les paramètres, la valeur sur laquelle il est défini et enfin l'ensemble des possibilités que le joueur peut régler. Cette configuration est sauvegardée dans le fichier `config.pickle` et est chargé au lancement du programme. Un fichier enregistré avec la librairie `pickle` est assez difficile à lire, alors il y a la version claire disponible dans le même dossier, `config.json`, contenant les mêmes données que le précédent mais sous le format json, plus facile à lire. Il devrait ressembler à cela : 
 ```Python
 {
 "Difficulté": 		{"Value": "Normal", 	"Available": ["Facile", "Normal", "Difficile"]},
@@ -48,4 +48,4 @@ Cependant, il se peut que vous ayez besoin de plus de ressource, comme par exemp
 "Bonus de temps":	{"Value": 30, 		"Available": [0,10,20,30,"..."]}
 }
 ```
-En cas de corruption du fichier `config.pickle`, ce fichier sera automatiquement recréé à partir de `config.json`. Ainsi, il est possible d'avoir accès à un paramètre à partir d'un module en utilisant `App.config["Paramètre"]["Value"]`. Par exemple, pour connaître la difficulté, il faudra utilisé `App.config["Paramètre"]["Value"]`, qui renvoie avec cette configuration "Normal"
+En cas de corruption du fichier `config.pickle`, ce fichier sera automatiquement recréé à partir de `config.json`. Ainsi, il est possible d'avoir accès à un paramètre à partir d'un module en utilisant `App.config["Paramètre"]["Value"]`. Par exemple, pour connaître la difficulté, il faudra utiliser `App.config["Paramètre"]["Value"]`, qui renvoie avec cette configuration "Normal"
