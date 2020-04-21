@@ -48,4 +48,4 @@ Cependant, il se peut que vous ayez besoin de plus de ressource, comme par exemp
 "Bonus de temps":	{"Value": 30, 		"Available": [0,10,20,30,"..."]}
 }
 ```
-En cas de corruption du fichier `config.pickle`, ce fichier sera automatiquement recréé à partir de `config.json`. Ainsi, il est possible d'avoir accès à un paramètre à partir d'un module en utilisant `App.config["Paramètre"]["Value"]`. Par exemple, pour connaître la difficulté, il faudra utiliser `App.config["Paramètre"]["Value"]`, qui renvoie avec cette configuration "Normal"
+En cas de corruption du fichier `config.pickle`, ce fichier sera automatiquement recréé à partir de `config.json`. Ainsi, il est possible d'avoir accès à un paramètre à partir d'un module en utilisant `App.config["Paramètre"]["Value"]`. Par exemple, pour connaître la difficulté, il faudra utiliser `App.config["Difficulté"]["Value"]`, qui renvoie avec cette configuration "Normal"
