@@ -9,7 +9,7 @@ Cependant, il est possible que le manuel doit être modifié si le code du jeu e
 | Version de la bombe         | Version du manuel    |
 | :-------------------------: | :------------------: |
 | v0.1 -> v0.12               | 1.0.X                |
-| v0.13                       | 1.1.X                |
+| +v0.13                      | 1.1.X                |
 
 En savoir plus sur la numérotation des versions : 
 
