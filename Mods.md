@@ -22,7 +22,7 @@ classModule["Module"] = Module()
 ```
 Pourquoi faire cela ? Cela permet au moteur de pouvoir interagir simplement avec ces classes : en effet, le module d'affichage (`display.py`) est indispensable au jeu, puisqu'il permet de communiquer avec les joueurs, et cela permet de pouvoir interagir avec très clairement, par exemple pour afficher un texte : `classModule["display"].write("ici afficher un texte !")`.
 
-Pour le programme, il est cependant nécessaire d'intégrer certaines fonctions pour que le jeu puisse correctement les exécuter, par exemple au lancement du jeu, ainsi qu'une variable : ces fonctions sont `start` et <voir fonction de réinitialisation>, et la variable `self.defuse` permettant au jeu de déterminer si le module a bel et bien été désamorcé. Cela peut être arrangé de la façon suivante : 
+Pour le programme, il est cependant nécessaire d'intégrer certaines fonctions pour que le jeu puisse correctement les exécuter, par exemple au lancement du jeu, ainsi qu'une variable : ces fonctions sont `start` et `reset`, ainsi que la variable `self.defuse` permettant au jeu de déterminer si le module a bel et bien été désamorcé. Cela peut être arrangé de la façon suivante : 
 ```python
 class Module():
     def __init__(self): # Très recommandé pour l'affichage même du module
@@ -33,8 +33,11 @@ class Module():
         self.label.grid(row = 1, column = 1, sticky = "NEWS")
 
 
-    def start(self):
+    def start(self): # Fonction éxécuté lorsque qu'une partie est lancé
         self.defuse = False # Cette valeur permet de connaître si le module est désactivé.
+
+    def reset(self): # Fonction éxécuté lorsque qu'une partie se fini (défaite ou victoire)
+        self.label.config(text = "un texte random affiché au reset")
 
 classModule["Module"] = Module()
 ```
