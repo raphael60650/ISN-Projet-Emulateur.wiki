@@ -3,4 +3,4 @@ Ce projet a été créé par Raphaël Caron ainsi que Sebastian Zitouni. Inspir�
 
 Le code a été pensé pour être complètement modulable, et ainsi facilité grandement la création de mods afin de créer votre propre module, voir même d'en supprimer certains.
 
-Les changelogs (fichier indiquant ce qui à évolué entre deux versions) sont disponible en commentaire dans le commit correspondant à la version. Cela permet d'utiliser le Markdown afin de le rendre plus lisible que s'il était placé en description du commit, ainsi que de pouvoir le modifier après qu'il ai été push.
+Les changelogs (fichier indiquant ce qui à évolué entre deux versions) sont disponibles en commentaire dans le commit correspondant à la version. Cela permet d'utiliser le Markdown afin de le rendre plus lisible que s'il était placé en description du commit, ainsi que de pouvoir le modifier après qu'il ai été push.
