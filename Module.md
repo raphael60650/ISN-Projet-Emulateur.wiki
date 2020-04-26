@@ -36,7 +36,7 @@ Le simon est un module contenant 4 boutons, et tout comme sur un super simon cla
 ## Morse
 Le morse consiste en une LED et un lecteur NFC, ainsi que 12 cartes. Le but est, en fonction d'un mot en morse émis par la LED, de déterminer laquelle des cartes doit être scanner avec le lecteur afin de désamorcer.
 
-* ?
+* Il contient la sous-fenêtre classModule["morse"].SelectFen où sont afficher les symboles.
 * Ce module est affiché en `row = 2, column = 2`
 * Aucune dépendance.
 
@@ -44,6 +44,6 @@ Le morse consiste en une LED et un lecteur NFC, ainsi que 12 cartes. Le but est,
 ## Bouton
 Ce module consiste en un simple bouton qui doit être appuyé après avoir désamorcé tous les autres modules.
 
-* ?
+* Aucun objet intéressant contenu.
 * Ce module est affiché en `row = 2, column = 3`
 * Dépendant du module des fils, puisque des règles peuvent varier en fonction des LEDs de ce module.
