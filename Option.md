@@ -9,6 +9,9 @@ Permet de débuter une partie classique. Le but consiste en désactiver tous les
 Permet d'accéder à un sous-menu permettant de changer certaines valeurs pour les paramètres.
 Voir _Sous-Menu Option_ plus bas
 
+- #### Mode Infini
+Permet de lancer le mode infini : les modules se réactivent tous après avoir été désamorcé, vos vies se réinitialisent, mais le temps restant se conserve.
+
 - #### Réinitialiser les options
 Permet de remettre les valeurs des paramètres aux valeurs par défaut.
 
@@ -46,4 +49,4 @@ Deutéranopie : Le rouge est remplacé par du gris et du noir.
 Tritanopie : Le bleu est remplacé par du gris et du noir.
 
 - #### Maximum score sauvegardé
-Permet de choisir combien de partie sont sauvegardé au maximum dans l'historique. Varie entre 5 et 300 (défaut: 30)
+Permet de choisir combien de partie sont sauvegardées au maximum dans l'historique. Varie entre 5 et 300 (défaut: 30)
