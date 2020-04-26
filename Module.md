@@ -4,7 +4,7 @@ Le jeu consiste en désamorcer plusieurs modules avant que le compte à rebours 
 ## Ecran d'affichage
 L'écran est le module permettant d'afficher du texte pour communiqué avec le joueur. Il est utilisé pour naviguer dans le menu et afficher le compte à rebours avant détonation, ainsi que de prévenir lors du désamorçage d'un module, ou au contraire lors d'une erreur.
 
-* Une fonction `write` permet d'afficher un message dessus, sous la forme `classModule["display"].write("message)`
+* Une fonction `write` permet d'afficher un message dessus, sous la forme `classModule["display"].write("message")`
 * Il est affiché dans la case `row = 1, column = 1`
 * Le jeu est dépendant de ce module puisque le moteur l'utilise pour le menu et le chronomètre, il ne doit pas être supprimé du dossier module.
 
