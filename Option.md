@@ -5,12 +5,20 @@ Dans le menu principal, il y a pour l'instant 4 options :
 - #### Lancer
 Permet de débuter une partie classique. Le but consiste en désactiver tous les modules pour désamorcer la bombe.
 
+- #### Mode Infini
+Permet de lancer le mode infini : les modules se réactivent tous après avoir été désamorcé, vos vies se réinitialisent, mais le temps restant se conserve.
+
 - #### Option
 Permet d'accéder à un sous-menu permettant de changer certaines valeurs pour les paramètres.
 Voir _Sous-Menu Option_ plus bas
 
-- #### Mode Infini
-Permet de lancer le mode infini : les modules se réactivent tous après avoir été désamorcé, vos vies se réinitialisent, mais le temps restant se conserve.
+- #### Historique
+Permet d'accéder à un sous-menu contenant la liste des dernières parties que vous avez jouée, avec leurs statistiques tels que : leur seed, le mode de jeu utilisé (Classique / Infini), si elle a été gagnée ou perdu, sa durée, le nombre de module ayant été désamorcé, le nombre de module désamorcé par minute, les paramètres utilisés lors de la partie, si cette partie a été archivée afin d'éviter la suppression automatique (Voir _Maximum Score Sauvegardé_ dans _Sous-Menu Option_) et enfin une option pour la supprimer.
+
+Note : faire droite en sélectionnant la statistique `seed` lancera une partie avec la même seed et le même mode de jeu que lorsque la partie original a été lancée (la partie devrait donc être identique). Cependant, si un module a été fortement mise à jour dans sa mécanique, qu'un module ait été supprimé ou ajouté ou que les paramètres ne sont plus les mêmes, il est possible que la partie ne soit pas identique.
+
+- #### Statistique
+Permet d'accéder à un sous-menu contenant une liste de vos statistiques de jeu tels que : le nombre de module que vous avez désamorcé au total, le temps de jeu total, votre nombre moyen de nombre de module désamorcé par minute, le nombre total de partie classique jouée, le nombre total de partie infini jouée, le nombre total de partie jouée, le nombre de partie classique gagnée (avec pourcentage) et le nombre de partie classique perdu (avec pourcentage).
 
 - #### Réinitialiser les options
 Permet de remettre les valeurs des paramètres aux valeurs par défaut.
