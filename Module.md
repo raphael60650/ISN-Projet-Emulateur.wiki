@@ -2,7 +2,7 @@
 Le jeu consiste en désamorcer plusieurs modules avant que le compte à rebours atteigne 0 ou que le joueur perde toutes ses vie. Cette page sert à se renseigner un peu sur chacun des modules prédéfinis et surtout, pour les bidouilleurs, de connaître les dépendances de ces modules, car oui, certains sont nécessaires aux fonctionnements d'autres module, voire même à celui du moteur du jeu lui-même !
 ***
 ## Ecran d'affichage
-L'écran est le module permettant d'afficher du texte pour communiqué avec le joueur. Il est utilisé pour naviguer dans le menu et afficher le compte à rebours avant détonation, ainsi que de prévenir lors du désamorçage d'un module, ou au contraire lors d'une erreur.
+L'écran est le module permettant d'afficher du texte pour communiquer avec le joueur. Il est utilisé pour naviguer dans le menu et afficher le compte à rebours avant détonation, ainsi que de prévenir lors du désamorçage d'un module, ou au contraire lors d'une erreur.
 
 * Une fonction `write` permet d'afficher un message dessus, sous la forme `classModule["display"].write("message")`
 * Il est affiché dans la case `row = 1, column = 1`
@@ -34,9 +34,9 @@ Le simon est un module contenant 4 boutons, et tout comme sur un super simon cla
 
 ***
 ## Morse
-Le morse consiste en une LED et un lecteur NFC, ainsi que 12 cartes. Le but est, en fonction d'un mot en morse émis par la LED, de déterminer laquelle des cartes doit être scanner avec le lecteur afin de désamorcer.
+Le morse consiste en une LED et un lecteur NFC, ainsi que 12 cartes. Le but est, en fonction d'un mot en morse émis par la LED, de déterminer laquelle des cartes doit être scannée avec le lecteur afin de désamorcer.
 
-* Il contient la sous-fenêtre classModule["morse"].SelectFen où sont afficher les symboles.
+* Il contient la sous-fenêtre classModule["morse"].SelectFen où sont affichés les symboles.
 * Ce module est affiché en `row = 2, column = 2`
 * Aucune dépendance.
 
