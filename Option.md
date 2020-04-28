@@ -20,13 +20,13 @@ Ferme l'application.
 
 ## Sous-Menu Option
 - #### Difficulté
-Permet de changer la difficulté entre Facile, Normal et Difficile. Rend les modules plus ou moins difficile à désactiver en changeant les conditions pour les désamorcer. (défaut: Normal)
+Permet de changer la difficulté entre Facile, Normal et Difficile. Rend les modules plus ou moins difficiles à désactiver en changeant les conditions pour les désamorcer. (défaut: Normal)
 
 - #### Vie
 Permet de changer le nombre d'erreur maximum que le démineur est autorisé à faire. Varie entre 1 et 10 (défaut: 3)
 
 - #### Temps
-Permet de changer le temps (en seconde) que le joueur a à sa disposition pour désamorcé la bombe. Varie entre 30s et 600s (défaut: 180s)
+Permet de changer le temps (en seconde) que le joueur a à sa disposition pour désamorcer la bombe. Varie entre 30s et 600s (défaut: 180s)
 
 - #### Bonus de temps
 Permet de changer le temps rajouté au joueur lorsqu'il arrive à désamorcer un module complètement. Varie entre 0s et 180s (défaut: 30s)
@@ -35,7 +35,7 @@ Permet de changer le temps rajouté au joueur lorsqu'il arrive à désamorcer un
 Permet de changer le temps retiré au joueur lorsqu'il perd une vie en se trompant. Varie entre 0s et 60s. (défaut: 0s)
 
 - #### Module négligeable
-Permet de négligé le désamorçage d'un module. Par exemple, si cette valeur est défini à 2 et qu'il y a 5 modules à désactivé, alors il n'est nécessaire de n'en désamorcer que 3. Varie entre 0 et 10 (défaut: 0)
+Permet de négliger le désamorçage d'un module. Par exemple, si cette valeur est défini à 2 et qu'il y a 5 modules à désactiver, alors il n'est nécessaire de n'en désamorcer que 3. Varie entre 0 et 10 (défaut: 0)
 
 - #### Mode daltonien
 Permet de changer la couleur des boutons du simon afin d'être plus facile à distinguer lorsqu'il clignote pour un daltonien.
