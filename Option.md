@@ -49,4 +49,4 @@ Deutéranopie : Le rouge est remplacé par du gris et du noir.
 Tritanopie : Le bleu est remplacé par du gris et du noir.
 
 - #### Maximum score sauvegardé
-Permet de choisir combien de partie sont sauvegardées au maximum dans l'historique. Varie entre 5 et 300 (défaut: 30)
+Permet de choisir combien de parties sont sauvegardées au maximum dans l'historique. Varie entre 5 et 300 (défaut: 30)
