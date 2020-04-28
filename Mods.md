@@ -1,7 +1,7 @@
 # Mods
 Un mod est une modification communautaire d'un jeu afin d'y ajouter un contenu. Cela permet aux joueurs de pouvoir ajouter leur concept à un jeu qu'il apprécie. Même si le projet n'est pas destiné à devenir un AAA et que ce n'est qu'un projet d'informatique, nous avons pensé cela important d'avoir un programme simple pour un joueur à moduler à sa guise. Voici alors comment installer ou créer un mod: 
 
-:warning: Les mods sont des codes python exécuté directement, si un module contient du code malveillant, il sera exécuté dès lors que le jeu lui-même n'aura fait que se lancer, pensez donc à vérifier le contenu du mod avant de l'installer :warning:
+:warning: Les mods sont des codes python exécutés directement, si un module contient du code malveillant, il sera exécuté dès lors que le jeu lui-même n'aura fait que se lancer, pensez donc à vérifier le contenu du mod avant de l'installer :warning:
 
 ***
 ## Installer un mod
