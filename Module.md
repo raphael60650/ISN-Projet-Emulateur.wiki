@@ -1,5 +1,5 @@
 # Les modules
-Le jeu consiste en désamorcer plusieurs modules avant que le compte à rebours atteigne 0 ou que le joueur perde toutes ses vie. Cette page sert à se renseigner un peu sur chacun des modules prédéfini et surtout, pour les bidouilleurs, de connaître les dépendances de ces modules, car oui, certains sont nécessaires aux fonctionnements d'autres module, voire même à celui du moteur du jeu lui-même !
+Le jeu consiste en désamorcer plusieurs modules avant que le compte à rebours atteigne 0 ou que le joueur perde toutes ses vie. Cette page sert à se renseigner un peu sur chacun des modules prédéfinis et surtout, pour les bidouilleurs, de connaître les dépendances de ces modules, car oui, certains sont nécessaires aux fonctionnements d'autres module, voire même à celui du moteur du jeu lui-même !
 ***
 ## Ecran d'affichage
 L'écran est le module permettant d'afficher du texte pour communiqué avec le joueur. Il est utilisé pour naviguer dans le menu et afficher le compte à rebours avant détonation, ainsi que de prévenir lors du désamorçage d'un module, ou au contraire lors d'une erreur.
