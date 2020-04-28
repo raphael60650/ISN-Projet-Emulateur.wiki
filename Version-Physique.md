@@ -13,3 +13,8 @@ Modèle de la boîte de la version physique :
 Image pour le lecteur NFC / RFID : 
 
 ![](https://user-images.githubusercontent.com/22552131/80303591-821b2680-87b1-11ea-93c1-4a33eda61086.jpg)
+
+***
+Premier brouillon du fonctionnement de la bombe : 
+
+![](https://user-images.githubusercontent.com/22552131/80509003-11266b00-8979-11ea-8d1f-079bb590d125.gif)
