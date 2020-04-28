@@ -52,3 +52,11 @@ Cependant, il se peut que vous ayez besoin de plus de ressource, comme par exemp
 }
 ```
 En cas de corruption du fichier `config.pickle`, ce fichier sera automatiquement recréé à partir de `config.json`. Ainsi, il est possible d'avoir accès à un paramètre à partir d'un module en utilisant `App.config["Paramètre"]["Value"]`. Par exemple, pour connaître la difficulté, il faudra utiliser `App.config["Difficulté"]["Value"]`, qui renvoie avec cette configuration "Normal"
+
+Vous avez surement remarqué que les `LabelFrame` dans le code on un style et une taille spécifique. Leur largeur et leur longueur valent toutes deux 180px, la bordure autour est de 4px, ils sont codés pour ne pas s'étendre en fonction des autres `LabelFrame` adjacents, et enfin leurs widgets sont centrés dans la case. Cela est réalisé avec les précisions suivantes sur la déclaration de `self.frame` : 
+```Python
+self.frame = LabelFrame(Fen, text = "nom du module", width = 180, height = 180, borderwidth = 4)
+self.frame.grid(row = None, column = None, sticky = "NEWS")
+self.frame.grid_propagate(0) # Force le LabelFrame à ne pas changer de taille
+self.frame.grid_columnconfigure(1, weight = 1) # Les objets sur la première colonne seront centrés
+```
