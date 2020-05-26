@@ -1,7 +1,7 @@
 # Option de la bombe
 La bombe peut être configurée depuis le menu principal pour ajuster certains paramètres.
 ## Menu Principal
-Dans le menu principal, il y a pour l'instant 4 options :
+Dans le menu principal, il y a pour l'instant 7 options :
 - #### Lancer
 Permet de débuter une partie classique. Le but consiste en désactiver tous les modules pour désamorcer la bombe.
 
