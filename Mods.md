@@ -60,3 +60,4 @@ self.frame.grid(row = None, column = None, sticky = "NEWS")
 self.frame.grid_propagate(0) # Force le LabelFrame à ne pas changer de taille
 self.frame.grid_columnconfigure(1, weight = 1) # Les objets sur la première colonne seront centrés
 ```
+On espère recevoir vos meilleures idées de mods et que vous vous amuserez à les créer, qui sait, peut-être pour votre futur projet d'ISN ?
